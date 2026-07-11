@@ -21,6 +21,7 @@ Rather than just calling `.fit()`, this notebook implements the underlying math 
 
 Python, NumPy, scikit-learn, matplotlib
 
-## Notebook
+## Notebooks
 
-[`notebook.ipynb`](notebook.ipynb)
+- [`linear_models_notebook.ipynb`](linear_models_notebook.ipynb) — original notebook, my own work
+- [`linear_models_notebook_polished.ipynb`](linear_models_notebook_polished.ipynb) — same analysis with AI-assisted documentation and formatting added for readability

@@ -29,6 +29,7 @@ Full pipeline from raw data to a tuned, evaluated model: EDA, stratified train/t
 
 Python, pandas, scikit-learn, matplotlib, seaborn
 
-## Notebook
+## Notebooks
 
-[`notebook.ipynb`](notebook.ipynb)
+- [`housing-ml-notebook.ipynb`](housing-ml-notebook.ipynb) — original notebook, my own work
+- [`housing_ml_notebook_polished.ipynb`](housing_ml_notebook_polished.ipynb) — same analysis with AI-assisted documentation and formatting added for readability

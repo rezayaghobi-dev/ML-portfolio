@@ -31,6 +31,7 @@ The SGD → Random Forest jump illustrates why a linear decision boundary strugg
 
 Python, scikit-learn, matplotlib
 
-## Notebook
+## Notebooks
 
-[`notebook.ipynb`](notebook.ipynb)
+- [`classification.ipynb`](classification.ipynb) — original notebook, my own work
+- [`classification_notebook_polished.ipynb`](classification_notebook_polished.ipynb) — same analysis with AI-assisted documentation and formatting added for readability
