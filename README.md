@@ -1,5 +1,5 @@
+📖 **Full write-ups with result plots:** [docs/Home.md](docs/Home.md)
 # Machine Learning Portfolio
-
 A collection of end-to-end machine learning projects covering regression, classification, and linear models built from first principles.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -25,3 +25,4 @@ Python, pandas, NumPy, scikit-learn, matplotlib, seaborn
 
 **Reza** — Computer Networks student, LPIC-1
 [GitHub](https://github.com/rezayaghobi-dev)
+s
